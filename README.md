@@ -20,5 +20,5 @@ This archive contains a minimal **MERN** (MongoDB, Express, React, Node) project
    - npm install
    - npm start
 
-The frontend expects the backend at `http://localhost:5000/api` by default. You can change `REACT_APP_API_URL` env variable in the frontend if needed.
+The frontend expects the backend at `http://localhost:5000/
 
